@@ -1,0 +1,9 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# will be copied from root README.md
+README.md
+
+ios/**
+
+.cache/**
+build/**
+compile_commands.json
